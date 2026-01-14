@@ -176,8 +176,8 @@ FOR 每个画面 (1 到 N):
 ### 💡 使用示例
 
 查看 `examples/` 目录获取完整示例：
+- **[v3.0 城市晨曦分镜脚本](./examples/城市晨曦_分镜脚本_v3.0.md)** ⭐ 最新
 - [v2.0 浪漫日落场景分镜脚本](./examples/浪漫日落场景_分镜脚本_v2.md)
-- v3.0 示例即将更新
 
 ### 🤝 贡献
 
@@ -264,7 +264,8 @@ The SKILL will automatically:
 ### 💡 Examples
 
 Check the `examples/` directory for complete examples:
-- [Romantic Sunset Scene Storyboard](./examples/浪漫日落场景_分镜脚本_v2.md)
+- **[Urban Dawn Storyboard v3.0](./examples/城市晨曦_分镜脚本_v3.0.md)** ⭐ Latest
+- [Romantic Sunset Scene Storyboard v2.0](./examples/浪漫日落场景_分镜脚本_v2.md)
 
 ### 🤝 Contributing
 
